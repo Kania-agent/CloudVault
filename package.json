@@ -1,0 +1,16 @@
+{
+  "name": "cloudvault",
+  "version": "1.0.0",
+  "description": "Secure cloud file management with drag-and-drop upload, folder organization, and real-time storage analytics dashboard.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "dashboard",
+    "web-app",
+    "ai-built"
+  ],
+  "author": "Kania-agent",
+  "license": "MIT"
+}
